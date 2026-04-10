@@ -1,0 +1,16 @@
+{
+  "points": {
+    "template": "points.png",
+    "y_username": 10000,
+    "y_rank": 1080,
+    "y_points": 1280,
+    "x_username": 700,
+    "x_rank": 730,
+    "x_points": 720,
+    "x_avatar": 720,
+    "y_avatar": 515,
+    "avatar_radius": 430,
+    "sizetext": "92px",
+    "colortext": "#050301"
+  }
+}
